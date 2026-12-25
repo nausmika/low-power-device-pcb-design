@@ -10,8 +10,8 @@
 ## Layout
 - Keep battery and load-switch paths short and wide, with few vias.
 - Use continuous ground on both layers. Connect ground pads with real tracks or vias, not only the pour.
-- Keep copper, parts and metal hardware out of the antenna area.
-- Place ESD protection near external connectors and decoupling near power pins. Add series resistors on data lines that leave the board.
+- Keep copper, parts, battery and metal hardware out of the antenna area. Put a module's antenna at or beyond the board edge and follow the maker's clearance, including inside the housing.
+- Place ESD protection at the external connector, with the line running through the protector's pad to the chip, no stub, no via before it, and a very short path to ground. Keep unprotected tracks away from that stretch. Place decoupling near power pins. Add series resistors on data lines that leave the board.
 - Keep high-impedance nodes short, clean and away from board edges; flux and moisture there raise sleep current.
 - Separate nets whose accidental solder bridge would defeat protection.
 - Keep assembled parts on one side where possible.
