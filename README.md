@@ -5,8 +5,8 @@
 An AI skill for designing battery-powered and energy-saving circuit boards: energy budget first, simulation before layout, and evidence at every gate.
 
 - `SKILL.md`: workflow and priorities
-- `references/`: low-power design, layout and protection, ordering, first power-up
-- `scripts/`: pad-gap check and BOM/CPL/rotation check (Python 3, no extra packages)
+- `references/`: topics people often miss, low-power design, layout and protection, ordering, first power-up, and sources
+- `scripts/`: energy budget and reservoir capacitor, pad-gap check and BOM/CPL/rotation check (Python 3, no extra packages)
 
 To install in Claude Code, copy this folder to `~/.claude/skills/low-power-device-pcb-design/` and start a new session.
 
